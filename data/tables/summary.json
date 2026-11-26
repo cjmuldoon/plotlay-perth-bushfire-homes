@@ -1,0 +1,48 @@
+{
+ "data_date": {
+  "census": "2016 and 2021 Census (9 August 2016, 10 August 2021)",
+  "prone": "Bush Fire Prone Areas (OBRM-026), designated 13 December 2025",
+  "gnaf": "G-NAF August 2026 (address points used to place homes inside a mesh block)",
+  "abs": "ASGS Edition 3 (2021) mesh blocks, suburbs and councils; Greater Perth"
+ },
+ "perth": {
+  "km2": 6417.0,
+  "prone_km2": 4725.9,
+  "prone_share_land": 74,
+  "area1_km2": 315.4,
+  "area2_km2": 4410.5,
+  "mesh_blocks": 27112,
+  "suburbs": 396,
+  "councils": 32
+ },
+ "dwellings": {
+  "d16": 818410,
+  "d21": 882987,
+  "added": 64577,
+  "added_r": 64600,
+  "d16_prone": 125149,
+  "d21_prone": 136746,
+  "added_prone": 11597,
+  "added_prone_r": 11600,
+  "share_added_prone": 18.0,
+  "share_2016_prone": 15.3,
+  "share_2021_prone": 15.5,
+  "growth_all_pct": 7.9,
+  "growth_prone_pct": 9.3,
+  "growth_out_pct": 7.6,
+  "gross_grew": 88668,
+  "gross_grew_prone": 15908,
+  "gross_share_prone": 17.9,
+  "added_a1": 7809,
+  "added_a2": 3788,
+  "a1_share_of_added_prone": 67,
+  "a2_share_of_added_prone": 33,
+  "d21_a1": 81761
+ },
+ "addresses": {
+  "all": 1164313,
+  "prone": 184107,
+  "share": 15.8,
+  "a1": 107619
+ }
+}
